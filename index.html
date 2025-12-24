@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tap Game Web + Iklan</title>
+
+<!-- Google AdSense -->
+<script async
+  src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"
+  data-ad-client="ca-pub-7565840236819481">
+</script>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f7f7f7;
+  }
+  h1 { margin-top: 20px; }
+  #score {
+    font-size: 24px;
+    margin: 20px;
+  }
+  button {
+    font-size: 20px;
+    padding: 15px 30px;
+    cursor: pointer;
+  }
+  #banner {
+    margin: 30px auto;
+    width: 320px;
+    height: 50px;
+  }
+</style>
+</head>
+
+<body>
+
+<h1>Tap Game</h1>
+<div id="score">Score: 0</div>
+<button onclick="tap()">TAP</button>
+
+<!-- BANNER IKLAN -->
+<div id="banner">
+  <ins class="adsbygoogle"
+    style="display:inline-block;width:320px;height:50px"
+    data-ad-client="ca-pub-7565840236819481"
+    data-ad-slot="3776142128"></ins>
+</div>
+
+<script>
+  let score = 0;
+
+  function tap() {
+    score++;
+    document.getElementById("score").innerText = "Score: " + score;
+  }
+
+  // Load AdSense
+  (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+</body>
+</html>
